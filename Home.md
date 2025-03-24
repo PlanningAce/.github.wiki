@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+Добро пожаловать в PlanningAce wiki!
